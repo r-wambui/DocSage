@@ -39,3 +39,7 @@ docs/.docusaurus
 
 # doc build
 docs/build
+
+# Added by Autar: environment files
+.env.local
+.env.*.local
